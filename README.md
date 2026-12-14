@@ -35,12 +35,4 @@ Total sales: about ₹106.2 million.
 - Power BI Desktop (open the `.pbix` file)
 - Python / pandas for data checks
 
-## How to use
 
-1. Clone the repo: `git clone https://github.com/urviprag/Diwali-Sales-Analysis.git`
-2. Open `powerbi/Diwali_Sales_Dashboard.pbix` in Power BI Desktop.
-3. If prompted, point the data source to `data/Diwali_Sales_Data.csv`.
-
-## Author
-
-Urvi Prajapati — [GitHub](https://github.com/urviprag) · [LinkedIn](https://www.linkedin.com/in/urvi-prajapati-0a663320)
